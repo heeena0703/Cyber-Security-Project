@@ -41,9 +41,11 @@ yarn-debug.log*
 yarn-error.log*
 
 # Data and model files (large)
+*.JOBLIB
 *.pkl
 *.h5
 *.hdf5
+*.csv
 
 # Ignore local git backup if created
 .git.backup
